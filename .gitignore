@@ -1,0 +1,15 @@
+/*
+
+
+!.gitignore
+!.clang-format
+
+!slate/
+!test/
+!bin/
+!plugins
+!examples/
+!res
+
+!CMakeLists.txt
+!cmake/
